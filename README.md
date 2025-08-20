@@ -7,7 +7,7 @@ This is the first experiment of Image Segmentation for BrainTumor Multiclass,
 , and a 512x512 pixels 
 <a href="https://drive.google.com/file/d/1i0k9uS2EwXm_vJp5vKl-FZGC9No7Szz1/view?usp=sharing">
 <b>Figshare-BrainTumor-PNG-ImageMask-Dataset.zip</b></a> with colorized 
-masks (meningioma:blue, glioma:green, 'pituitary tumor:red).
+masks (meningioma:blue, glioma:green, pituitary tumor:red).
 which was derived by us from 
 <a href="https://www.kaggle.com/datasets/ashkhagan/figshare-brain-tumor-dataset/data">
 <b>Figshare Brain Tumor Dataset</b>
@@ -18,7 +18,7 @@ which was derived by us from
 
 As shown below, the inferred masks predicted by our segmentation model trained on the 
 PNG dataset appear similar to the ground truth masks.<br>
-<b>rgb_map (meningioma:blue, glioma:green, 'pituitary tumor:red )</b>
+<b>rgb_map (meningioma:blue, glioma:green, pituitary tumor:red )</b>
 <br>
 <table>
 <tr>
@@ -267,8 +267,8 @@ The loss (categorical_crossentropy) to this BrainTumor/test was low and dice_coe
 high as shown below.
 <br>
 <pre>
-categorical_crossentropy,0.0246
-dice_coef_multiclass,0.9849
+categorical_crossentropy,0.0284
+dice_coef_multiclass,0.9865
 </pre>
 <br>
 
@@ -296,6 +296,8 @@ python ../../../src/TensorFlowFlexUNetInferencer.py ./train_eval_infer_aug.confi
 <br>
 <hr>
 <b>Enlarged images and masks of 512x512 pixels</b><br>
+<b>rgb_map (meningioma:blue, glioma:green, pituitary tumor:red )</b>
+<br>
 <table>
 <tr>
 <th>Image</th>
