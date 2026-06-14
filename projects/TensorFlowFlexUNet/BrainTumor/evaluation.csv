@@ -1,2 +1,2 @@
-categorical_crossentropy,0.0284
-dice_coef_multiclass,0.9865
+categorical_crossentropy,0.0206
+dice_coef_multiclass,0.9905

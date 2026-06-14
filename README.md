@@ -1,24 +1,30 @@
-<h2>TensorFlow-FlexUNet-Image-Segmentation-Figshare-BrainTumor (2025/08/19)</h2>
+<h2>TensorFlow-FlexUNet-Image-Segmentation-Figshare-BrainTumor (Updated: 2026/06/14)</h2>
+Sarah T. Arai<br>
+Software Laboratory antillia.com<br>
 
-This is the first experiment of Image Segmentation for BrainTumor Multiclass, 
+<ul>
+<li>2026/06/14: Modified <a href="./generator/ImageMaskDatasetGenerator.py">
+ImageMaskDatasetGenerator</a> class, and regenerated our PNG-ImageMask-Dataset.
+</li>
+</ul>
+This is the second experiment of Image Segmentation for BrainTumor Multiclass, 
  based on our 
  <a href="https://github.com/sarah-antillia/TensorFlow-FlexUNet-Image-Segmentation-Model">
 <b>TensorFlowFlexUNet (TensorFlow Flexible UNet Image Segmentation Model for Multiclass)</b></a>
-, and a 512x512 pixels 
-<a href="https://drive.google.com/file/d/1i0k9uS2EwXm_vJp5vKl-FZGC9No7Szz1/view?usp=sharing">
-<b>Figshare-BrainTumor-PNG-ImageMask-Dataset.zip</b></a> with colorized 
-masks (meningioma:blue, glioma:green, pituitary tumor:red).
+, and a 512x512 pixels PNG
+<a href="https://drive.google.com/file/d/1fOChpRI2WsAoMQVA379Ws-OSlaeXlw3O/view?usp=sharing">
+<b>Figshare-BrainTumor-ImageMask-Datasetzip</b></a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) with colorized 
+masks (Meningioma:yellow, Glioma:cyan, Pituitary tumor:mazenta).
 which was derived by us from 
 <a href="https://www.kaggle.com/datasets/ashkhagan/figshare-brain-tumor-dataset/data">
 <b>Figshare Brain Tumor Dataset</b>
 </a>
 <br>
 <br>
-<b>Acutual Image Segmentation for 512x512 BrainTumor images</b><br>
-
+<b>Acutual Image Segmentation for Figshare BrainTumor Images of 512x512 pixels</b><br>
 As shown below, the inferred masks predicted by our segmentation model trained on the 
-PNG dataset appear similar to the ground truth masks.<br>
-<b>rgb_map (meningioma:blue, glioma:green, pituitary tumor:red )</b>
+PNG dataset appear similar to the ground truth masks.<br><br>
+<b>class_color_map {Meningioma:yellow, Glioma:cyan, Pituitary tumor:mazenta}</b>
 <br>
 <table>
 <tr>
@@ -27,19 +33,19 @@ PNG dataset appear similar to the ground truth masks.<br>
 <th>Prediction: inferred_mask</th>
 </tr>
 <tr>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/10060.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/10060.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/10060.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/12426.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/12426.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/12426.png" width="320" height="auto"></td>
 </tr>
 <tr>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/10955.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/10955.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/10955.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/12091.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/12091.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/12091.png" width="320" height="auto"></td>
 </tr>
 <tr>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/12352.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/12352.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/12352.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/10055.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/10055.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/10055.png" width="320" height="auto"></td>
 </tr>
 </table>
 <hr>
@@ -91,8 +97,8 @@ https://github.com/chengjun583/brainTumorRetrieval<br>
 </h3>
  If you would like to train this BrainTumor Segmentation model by yourself,
  please download the dataset from the google drive  
-<a href="https://drive.google.com/file/d/1i0k9uS2EwXm_vJp5vKl-FZGC9No7Szz1/view?usp=sharing">
-Figshare-BrainTumor-PNG-ImageMask-Dataset.zip</a>.
+<a href="https://drive.google.com/file/d/1fOChpRI2WsAoMQVA379Ws-OSlaeXlw3O/view?usp=sharing">
+Figshare-BrainTumor-ImageMask-Dataset.zip</a>.
 <br>
 , expand the downloaded ImageMaskDataset and put it under <b>./dataset</b> folder to be
 <pre>
@@ -139,9 +145,9 @@ Please move to ./projects/TensorFlowFlexUNet/BrainTumor and run the following ba
 <hr>
 
 <b>Model parameters</b><br>
-Defined a small <b>base_filters = 16 </b> and large <b>base_kernels = (9,9)</b> for the first Conv Layer of Encoder Block of 
+Defined a small <b>base_filters = 16 </b> and large <b>base_kernels = (11,11)</b> for the first Conv Layer of Encoder Block of 
 <a href="./src/TensorFlowFlexUNet.py">TensorFlowFlexUNet.py</a> 
-and a large num_layers (including a bridge between Encoder and Decoder Blocks).
+and a large <b>num_layers = 8</b> (including a bridge between Encoder and Decoder Blocks).
 <pre>
 [model]
 ;You may specify your own UNet class derived from our TensorFlowFlexModel
@@ -150,10 +156,10 @@ generator     =  False
 image_width    = 512
 image_height   = 512
 image_channels = 3
+input_normalize = True
 num_classes    = 4
-
 base_filters   = 16
-base_kernels   = (9,9)
+base_kernels   = (11,11)
 num_layers     = 8
 dropout_rate   = 0.05
 dilation       = (1,1)
@@ -192,15 +198,13 @@ Enabled early stopping callback with patience parameter.
 [train]
 patience      = 10
 </pre>
-
 <b>RGB Color map</b><br>
 rgb color map dict for BrainTumor 1+3 classes.<br>
 <pre>
 [mask]
 mask_file_format = ".png"
-;background;black,  meningioma:blue, glioma:green, 'pituitary tumor:red
-; rgb_map = {(0, 0, 0), (0,0,255):1,    (0,255,0):2,   (255, 0, 0):3}
-
+;background;black,  Meningioma:yellow, Glioma:cyaj, 'Pituitary tumor:mazenta
+rgb_map = {(0, 0, 0):0, (255,255,0):1, (0,255,255):2, (255, 0, 255):3}
 </pre>
 
 <b>Epoch change inference callback</b><br>
@@ -222,67 +226,63 @@ discouraging results.
 <b>Il faut de la patience.</b>
  <br>
  <br>
- 
 <b>Epoch_change_inference output at starting (epoch 1,2,3)</b><br>
 <img src="./projects/TensorFlowFlexUNet/BrainTumor/asset/epoch_change_infer_at_start.png" width="1024" height="auto"><br>
 <br>
-<b>Epoch_change_inference output at middlepoint (epoch 19,20,21)</b><br>
+<b>Epoch_change_inference output at middlepoint (epoch 16,17,18)</b><br>
 <img src="./projects/TensorFlowFlexUNet/BrainTumor/asset/epoch_change_infer_at_middlepoint.png" width="1024" height="auto"><br>
 <br>
-<b>Epoch_change_inference output at ending (epoch 39,40,41)</b><br>
+<b>Epoch_change_inference output at ending (epoch 33,34,35)</b><br>
 <img src="./projects/TensorFlowFlexUNet/BrainTumor/asset/epoch_change_infer_at_end.png" width="1024" height="auto"><br>
 <br>
-In this experiment, the training process was terminated at epoch 41.<br><br>
-<img src="./projects/TensorFlowFlexUNet/BrainTumor/asset/train_console_output_at_epoch41.png" width="920" height="auto"><br>
+In this experiment, the training process was terminated at epoch 35.<br><br>
+<img src="./projects/TensorFlowFlexUNet/BrainTumor/asset/train_console_output_at_epoch35.png" width="920" height="auto"><br>
 <br>
-
 <a href="./projects/TensorFlowFlexUNet/BrainTumor/eval/train_metrics.csv">train_metrics.csv</a><br>
 <img src="./projects/TensorFlowFlexUNet/BrainTumor/eval/train_metrics.png" width="520" height="auto"><br>
-
 <br>
 <a href="./projects/TensorFlowFlexUNet/BrainTumor/eval/train_losses.csv">train_losses.csv</a><br>
 <img src="./projects/TensorFlowFlexUNet/BrainTumor/eval/train_losses.png" width="520" height="auto"><br>
-
 <br>
 
 <h3>
 4 Evaluation
 </h3>
-Please move to <b>./projects/TensorFlowFlexUNet/BrainTumor</b> folder,<br>
+Please move to <b>./projects/TensorFlowFlexUNet/BrainTumor</b> folder,
 and run the following bat file to evaluate TensorFlowFlexUNet model for BrainTumor.<br>
 <pre>
-./2.evaluate.bat
+>./2.evaluate.bat
 </pre>
 This bat file simply runs the following command.
 <pre>
-python ../../../src/TensorFlowFlexUNetEvaluator.py ./train_eval_infer_aug.config
+>python ../../../src/TensorFlowFlexUNetEvaluator.py ./train_eval_infer_aug.config
 </pre>
 
 Evaluation console output:<br>
-<img src="./projects/TensorFlowFlexUNet/BrainTumor/asset/evaluate_console_output_at_epoch41.png" width="920" height="auto">
+<img src="./projects/TensorFlowFlexUNet/BrainTumor/asset/evaluate_console_output_at_epoch35.png" width="920" height="auto">
 <br><br>
 
 <a href="./projects/TensorFlowFlexUNet/BrainTumor/evaluation.csv">evaluation.csv</a><br>
-The loss (categorical_crossentropy) to this BrainTumor/test was low and dice_coef_multiclass 
+The loss (categorical_crossentropy) to this BrainTumor/test was not low but dice_coef_multiclass 
 high as shown below.
 <br>
 <pre>
-categorical_crossentropy,0.0284
-dice_coef_multiclass,0.9865
+categorical_crossentropy,0.0206
+dice_coef_multiclass,0.9905
 </pre>
 <br>
 
 <h3>
 5 Inference
 </h3>
-Please move <b>./projects/TensorFlowFlexUNet/BrainTumor</b> folder<br>
+Please move <b>./projects/TensorFlowFlexUNet/BrainTumor</b> folder 
 ,and run the following bat file to infer segmentation regions for images by the Trained-TensorFlowFlexUNet model for BrainTumor.<br>
 <pre>
-./3.infer.bat
+>./3.infer.bat
 </pre>
 This simply runs the following command.
 <pre>
-python ../../../src/TensorFlowFlexUNetInferencer.py ./train_eval_infer_aug.config
+>python ../../../src/TensorFlowFlexUNetInferencer.py ./train_eval_infer_aug.config
 </pre>
 <hr>
 <b>mini_test_images</b><br>
@@ -295,8 +295,8 @@ python ../../../src/TensorFlowFlexUNetInferencer.py ./train_eval_infer_aug.confi
 <img src="./projects/TensorFlowFlexUNet/BrainTumor/asset/mini_test_output.png" width="1024" height="auto"><br>
 <br>
 <hr>
-<b>Enlarged images and masks of 512x512 pixels</b><br>
-<b>rgb_map (meningioma:blue, glioma:green, pituitary tumor:red )</b>
+<b>Enlarged images and masks of Figshare BrainTumor of 512x512 pixels</b><br><br>
+<b>class_color_map {Meningioma:yellow, Glioma:cyan, Pituitary tumor:mazenta}</b>
 <br>
 <table>
 <tr>
@@ -306,43 +306,39 @@ python ../../../src/TensorFlowFlexUNetInferencer.py ./train_eval_infer_aug.confi
 </tr>
 
 <tr>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/10060.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/10060.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/10060.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/12426.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/12426.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/12426.png" width="320" height="auto"></td>
 </tr>
 
 <tr>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/11009.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/11009.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/11009.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/12711.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/12711.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/12711.png" width="320" height="auto"></td>
 </tr>
 
 <tr>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/12671.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/12671.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/12671.png" width="320" height="auto"></td>
-</tr>
-
-
-
-<tr>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/12996.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/12996.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/12996.png" width="320" height="auto"></td>
-</tr>
-
-
-
-<tr>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/12788.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/12788.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/12788.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/11082.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/11082.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/11082.png" width="320" height="auto"></td>
 </tr>
 
 <tr>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/12876.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/12876.png" width="320" height="auto"></td>
-<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/12876.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/11607.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/11607.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/11607.png" width="320" height="auto"></td>
+</tr>
+
+<tr>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/10013.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/10013.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/10013.png" width="320" height="auto"></td>
+</tr>
+
+<tr>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/images/10794.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test/masks/10794.png" width="320" height="auto"></td>
+<td><img src="./projects/TensorFlowFlexUNet/BrainTumor/mini_test_output/10794.png" width="320" height="auto"></td>
 </tr>
 </table>
 <hr>
